@@ -448,16 +448,17 @@ body.oc-mode:has(section.lesson.on .oc) #doneRow,body.oc-mode:has(section.lesson
       <tr data-t="2026-12-14T15:30"><td class="t">14:40</td><td>★ Q8 원격 명령 서버, ○ client</td><td>○ 버리기</td></tr>
       <tr data-t="2026-12-14T16:00"><td class="t">15:40</td><td>쉬기 15분 → <a href="#g-ex">시험 영어 표</a> 2분</td><td></td></tr>
       <tr data-t="2026-12-14T17:00"><td class="t">16:00</td><td><b>모의 시험 45분, 시험지 방식</b>: 오른쪽 위 「전체 보기」로 열고 답을 펼치지 않은 채 종이에 다 쓴다. 처음 보는 변형을 읽는 데 걸린 시간 기록</td><td>절대 지키기</td></tr>
-      <tr data-t="2026-12-14T17:50"><td class="t">17:00</td><td>한꺼번에 채점 → 틀린 문항마다 해당 단원 카드로 돌아가기</td><td>지키기</td></tr>
+      <tr data-t="2026-12-14T17:50"><td class="t">17:00</td><td>한꺼번에 채점 → 틀린 문항마다 해당 단원 카드로 돌아가고, 같은 유형을 연습기나 새 문제로 하나 더</td><td>지키기</td></tr>
       <tr data-t="2026-12-14T19:00"><td class="t">17:50</td><td>저녁, 쉬기</td><td></td></tr>
-      <tr data-t="2026-12-14T20:30"><td class="t">19:00</td><td>틀린 유형만 연습기와 새 문제로. 남으면 ○ 단원 (process, lab-07, web server, Shell ○)</td><td>○ 버리기</td></tr>
-      <tr data-t="2026-12-14T23:59"><td class="t">20:30</td><td>「최종 회상」 + 원문 8문항을 답 가리고 한 번 더. <b>23:00 전에 자기</b></td><td>지키기</td></tr>
+      <tr data-t="2026-12-14T19:50"><td class="t">19:00</td><td><b>lab 코드 단원</b> ◐ (중간고사에서 가장 어려운 문제가 과제 코드에서 나옴): Shell strtok, if 처리, jobs → lab-07 → client, web server</td><td>web server는 카드만</td></tr>
+      <tr data-t="2026-12-14T20:50"><td class="t">20:00</td><td><b>어려운 변형 세트</b> (연습 문제보다 한 단계 어려운 문항, lab 코드와 여러 개념을 엮은 추적): 모의 시험처럼 종이에 먼저 풀기</td><td>절반만 풀기</td></tr>
+      <tr data-t="2026-12-14T23:59"><td class="t">21:00</td><td>「최종 회상」 + 원문 8문항을 답 가리고 한 번 더. <b>23:00 전에 자기</b></td><td>지키기</td></tr>
       <tr data-t="2026-12-15T10:30"><td class="t">12/15 (화) 08:30</td><td>60분, <b>새 내용 금지</b>: 되짚기 주문 줄 → 오답 노트 → Q5와 Q8 부록 코드 한 번 훑기</td><td>10:30 출발 → 11:00 IT5-224/225</td></tr>
     </tbody>
   </table></div>
 
   <div class="key"><p class="label">밀렸을 때 버리는 순서 (위부터)</p><ol>
-    <li>되짚기와 19:00 칸의 ○ 단원</li>
+    <li>되짚기와 ○ 단원</li>
     <li>○ 단원</li>
     <li>◐ 단원의 빈칸 풀이 (카드만 남기기)</li>
     <li>★ 단원의 읽기 (핵심, 풀이 예, 카드만 남기기)</li>
@@ -479,7 +480,7 @@ body.oc-mode:has(section.lesson.on .oc) #doneRow,body.oc-mode:has(section.lesson
 
   <div class="key"><p class="label">규칙</p><ul>
     <li>[집중 15분]을 누르고 시작. 소리가 나면 5분 쉬기. 쉬는 동안 영상은 안 봐요.</li>
-    <li>지금 할 칸은 표에서 색으로 표시돼요. 시각이 지나면 다음 칸으로 넘어가요.</li>
+    <li>지금 할 칸은 표에서 색으로 표시돼요. 시각이 지나면 [다음] 대신 <b>왼쪽 목차에서 표에 적힌 단원으로 바로 가요</b>. Shell, Threads, Socket 안의 lab 코드 단원(◐)은 12/14 19:00 칸에서 몰아서 봐요.</li>
     <li>race condition, Q5 같은 순서 문제는 읽기만 하지 말고 <b>종이에 줄 번호를 따라 써요</b>. 틀리면 그 자리에서 연습기로 새 문제를 하나 더 풀어요.</li>
     <li>시험은 영어예요. 카드의 영어 문장은 소리 내어 한 번 읽어요. 전공 용어는 사이트에서도 영어 그대로라 시험지와 같아요. 헷갈리는 쪽은 <b>always, only, immediately, redundantly 같은 일반 영어</b>라서 <a href="#g-ex">시험 영어 표</a>에 모아 뒀어요.</li>
     <li>답은 한국어로 써도 돼요. 이유를 쓸 때는 <b>한국어 문장 + 핵심 용어는 영어</b>로 써요(예: F, write end가 모두 닫혀야 EOF).</li>
@@ -891,10 +892,10 @@ fi</code></pre>
   </div>
 </section>
 
-<section class="lesson nchunk" id="s6-7" data-ch="s6" data-pri="C" data-title="○ Command-line parsing과 strtok">
-  <p class="eyebrow">Shell · 7 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 4분</span></p>
+<section class="lesson nchunk" id="s6-7" data-ch="s6" data-pri="B" data-title="◐ Command-line parsing과 strtok">
+  <p class="eyebrow">Shell · 7 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 6분</span></p>
   <h2>Command-line parsing과 strtok</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 strtok 사용법(첫 호출은 문자열, 다음은 NULL), token 개수, parse_command가 만든 args 배열의 끝(NULL)을 묻는다.</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -945,10 +946,10 @@ fi</code></pre>
   </div>
 </section>
 
-<section class="lesson nchunk" id="s6-8" data-ch="s6" data-pri="C" data-title="○ mini-shell의 if 처리 (handle_if_block)">
-  <p class="eyebrow">Shell · 8 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 3분</span></p>
+<section class="lesson nchunk" id="s6-8" data-ch="s6" data-pri="B" data-title="◐ mini-shell의 if 처리 (handle_if_block)">
+  <p class="eyebrow">Shell · 8 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 5분</span></p>
   <h2>mini-shell의 if 처리 (handle_if_block)</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 shell이 control flow를 어떻게 구현하는지(조건 명령을 fork, exec 해서 exit status 0이면 블록 실행), then이 없을 때 오류를 묻는다.</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -988,10 +989,10 @@ fi</code></pre>
   </div>
 </section>
 
-<section class="lesson nchunk" id="s6-9" data-ch="s6" data-pri="C" data-title="○ lab-06: background &amp;, Ctrl+Z, jobs, fg">
-  <p class="eyebrow">Shell · 9 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 3분</span></p>
+<section class="lesson nchunk" id="s6-9" data-ch="s6" data-pri="B" data-title="◐ lab-06: background &amp;, Ctrl+Z, jobs, fg">
+  <p class="eyebrow">Shell · 9 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 6분</span></p>
   <h2>lab-06: background &amp;, Ctrl+Z, jobs, fg</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 background 실행 때 shell이 wait하지 않는다는 점, 멈춘 자식 감지(WUNTRACED, WIFSTOPPED), fg가 보내는 signal(SIGCONT)을 묻는다.</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -1688,10 +1689,10 @@ Hardware: restore regs(B) from k-stack(B)
   </div>
 </section>
 
-<section class="lesson nchunk" id="s7-9" data-ch="s7" data-pri="C" data-title="○ lab-07: wc_mt 병렬 단어 세기와 wc_mt_overlap">
-  <p class="eyebrow">Threads · 9 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 5분</span></p>
+<section class="lesson nchunk" id="s7-9" data-ch="s7" data-pri="B" data-title="◐ lab-07: wc_mt 병렬 단어 세기와 wc_mt_overlap">
+  <p class="eyebrow">Threads · 9 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 8분</span></p>
   <h2>lab-07: wc_mt 병렬 단어 세기와 wc_mt_overlap</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 이걸 묻는다: wc_mt가 파일을 thread 수로 나누는 방법과 lock 없이 결과를 모으는 이유, wc_mt_overlap의 producer/consumer 구조(not_empty, not_full, is_done, broadcast)와 단일 코어에서도 빨라지는 이유</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -1853,10 +1854,10 @@ Hardware: restore regs(B) from k-stack(B)
   </div>
 </section>
 
-<section class="lesson nchunk" id="s8b-3" data-ch="s8b" data-pri="C" data-title="○ client 4단계: socket → connect → read/write → close (timeclnt.c)">
-  <p class="eyebrow">Socket · 3 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 4분</span></p>
+<section class="lesson nchunk" id="s8b-3" data-ch="s8b" data-pri="B" data-title="◐ client 4단계: socket → connect → read/write → close (timeclnt.c)">
+  <p class="eyebrow">Socket · 3 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 6분</span></p>
   <h2>client 4단계: socket → connect → read/write → close (timeclnt.c)</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 client가 부르는 함수(bind, listen, accept는 안 부름), connect 반환값, 연결된 socket으로 read와 write를 모두 한다는 점, 전체 흐름 그림을 묻는다.</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -2020,10 +2021,10 @@ Hardware: restore regs(B) from k-stack(B)
   </div>
 </section>
 
-<section class="lesson nchunk" id="s8b-5" data-ch="s8b" data-pri="C" data-title="○ web server와 HTTP GET, multi-threaded web server (lab-08)">
-  <p class="eyebrow">Socket · 5 <span class="pri pri-C">○ 카드만</span> <span class="pages">약 5분</span></p>
+<section class="lesson nchunk" id="s8b-5" data-ch="s8b" data-pri="B" data-title="◐ web server와 HTTP GET, multi-threaded web server (lab-08)">
+  <p class="eyebrow">Socket · 5 <span class="pri pri-B">◐ 핵심만</span> <span class="pages">약 8분</span></p>
   <h2>web server와 HTTP GET, multi-threaded web server (lab-08)</h2>
-  <div class="pri-note pri-C"><p><b>○ 카드만</b>: 출제 가능성이 낮아요. <b>핵심 떠올리기 + 떠올리기 카드만</b> 빠르게 넘기고, 시간이 밀렸으면 통째로 건너뛰어요.</p></div>
+  <div class="pri-note pri-B"><p><b>◐ 핵심만</b>: 시간이 없으니 <b>1 읽기는 건너뛰고</b> 2 핵심 정리 → 4 떠올리기 카드만 해요. 핵심 칸이 이해 안 되면 그때만 읽기를 펴 보세요.</p></div>
   <p class="goal">시험에서 HTTP 요청 줄의 세 부분, 응답 status line과 status code(200, 404, 405, 403), web server가 accept 뒤 하는 일, lab 8-3의 thread pool 구조(producer와 consumer)를 묻는다.</p>
   <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
   <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
@@ -2421,7 +2422,330 @@ Hardware: restore regs(B) from k-stack(B)
     </ol></div>
   </div>
 </section>
-<section class="lesson nchunk" id="rcF" data-ch="9" data-title="최종 회상" data-src="g-s0,s0-1,s0-2,s0-3,s0-4,g-s6,s6-1,s6-2,s6-3,s6-4,s6-5,s6-6,s6-7,s6-8,s6-9,g-s8a,s8a-1,s8a-2,s8a-3,s8a-4,g-s7,s7-1,s7-2,s7-3,s7-4,s7-5,s7-6,s7-7,s7-8,s7-9,g-s8b,s8b-1,s8b-2,s8b-3,s8b-4,s8b-5,g-ex,g-sm,sm-1,sm-2" data-max="40" data-final="1">
+<section class="lesson nchunk" id="sx-1" data-ch="sx" data-pri="A" data-title="★ 고난도 22문항 (lab 코드 변형, 추적, 함정 표현)">
+  <p class="eyebrow">어려운 변형 · 1 <span class="pri pri-A">★ 필수</span> <span class="pages">약 32분</span></p>
+  <h2>고난도 22문항 (lab 코드 변형, 추적, 함정 표현)</h2>
+  <p class="goal">시험에서 이걸 묻는다: 중간고사에서 가장 어려운 문제는 lab 코드 기반이었고, ppt와 다른 표현이나 always, only, never 같은 한정어로 진위가 갈리는 선지가 있었다. 여기 문항은 모두 실제 실행이나 전수 나열로 답을 확인했다.</p>
+  <ol class="flow"><li>읽기</li><li>핵심</li><li>풀이 예</li><li>떠올리기</li></ol>
+  <div class="nstep"><p class="nlab"><span>1</span> 읽기</p>
+    <p><b>한 줄 요약</b>: 연습 문제보다 한 단계 어려운 세트다. 중간고사처럼 <b>lab 코드를 한두 줄 바꾼 문항</b>, 개념 여러 개를 엮은 <b>추적 문항</b>, ppt와 다른 말과 한정어(only, always, immediately, at most, never)로 진위가 갈리는 <b>함정 T/F</b>를 섞었다. 모든 코드 동작은 WSL(gcc, -pthread)에서 실제로 돌려 확인했다.</p>
+    <p>먼저 알아 둘 말 넷. ① <b>fd leak</b>(fd 누수): 연 file descriptor를 close하지 않아 번호가 계속 쌓이는 것. 다음 open이나 accept는 그다음 빈 번호를 받는다(lowest available 규칙 [lec06 p.47, 54]). ② <b>process가 끝나면 그 process가 연 fd는 kernel이 모두 닫는다</b>(슬라이드 외 보충). socket 연결 fd도 마찬가지로, fork로 복사되었으면 <b>모든 사본</b>이 close되어야 상대가 EOF를 받는다(슬라이드 p.40은 한쪽 close만 말함, 복사본 규칙은 보충). ③ 깨어난 thread는 <b>바로 실행된다는 보장이 없다</b>. signal로 깨어나도 mutex를 다시 얻을 때까지 기다리고, 그사이 다른 thread가 상태를 바꿀 수 있다(No guarantee the state remains valid [lec07 p.75]). 그래서 wait는 while로 감싸 다시 검사한다 [lec07 p.77]. ④ <b>little-endian</b>: x86 CPU가 정수의 낮은 byte를 먼저 저장하는 방식. network byte order는 그 반대라서 htons가 필요하다(슬라이드 외 보충).</p>
+    <p>줄 번호 표기: 아래 코드는 lab과 강의 원문의 줄 번호를 그대로 썼고, 문제와 관계없는 줄은 생략했다(번호가 건너뛰는 곳). 새로 만든 짧은 코드는 01부터 센다.</p>
+    <p><b>① mini-shell-1 redirection (lab06 p.12, 원문)</b>
+<pre><code>121: int execute_external_command(char **args) {
+122:   int input_fd = -1, output_fd = -1;
+123:   char *clean_args[MAX_ARGS];
+124:   int j = 0;
+127:   for (int i = 0; args[i] != NULL; i++) {
+128:     if (strcmp(args[i], "&lt;") == 0 &amp;&amp; args[i + 1]) {
+129:       input_fd = open(args[i + 1], O_RDONLY);
+130:       if (input_fd &lt; 0) {
+131:         perror("open for input");
+132:         return -1;
+133:       }
+134:       i++;
+135:     } else if (strcmp(args[i], "&gt;") == 0 &amp;&amp; args[i + 1]) {
+136:       output_fd = open(args[i + 1],
+137:                        O_WRONLY | O_CREAT | O_TRUNC, 0644);
+138:       if (output_fd &lt; 0) {
+139:         perror("open for output");
+140:         return -1;
+141:       }
+142:       i++;
+143:     } else {
+144:       clean_args[j++] = args[i];
+145:     }
+146:   }
+147:   clean_args[j] = NULL;
+148:   pid_t pid = fork();
+149:   if (pid &lt; 0) {
+150:     perror("fork");
+151:     return -1;
+152:   } else if (pid == 0) {
+153:     if (input_fd != -1) {
+154:       dup2(input_fd, STDIN_FILENO);
+155:       close(input_fd);
+156:     }
+157:     if (output_fd != -1) {
+158:       dup2(output_fd, STDOUT_FILENO);
+159:       close(output_fd);
+160:     }
+161:     execvp(clean_args[0], clean_args);
+162:     fprintf(stderr, "%s: command not found\n", clean_args[0]);
+163:     exit(1);
+164:   } else {
+165:     int status;
+166:     waitpid(pid, &amp;status, 0);
+167:     return WIFEXITED(status) ? WEXITSTATUS(status) : -1;
+168:   }
+169: }</code></pre></p>
+    <p><b>② mini-shell-1 if (lab06 p.14–15, 원문)</b>
+<pre><code>250:   // Read lines until 'fi' is found
+251:   while (fgets(line, sizeof(line), input)) {
+252:     if (is_blank_line(line)) continue;
+253:     char tmp[MAX_LINE];
+254:     strncpy(tmp, line, MAX_LINE);
+255:     tmp[MAX_LINE - 1] = '\0';
+256:     char *first_token = strtok(tmp, " \t\n");
+257:     if (first_token &amp;&amp; strcmp(first_token, "fi") == 0) {
+258:       found_fi = 1;
+259:       break;
+260:     }
+           ...  /* 261-267: store line into block[count++] */
+276:   char *args[MAX_ARGS];
+277:   parse_command(cond_line, args);
+278:   int cond_result = execute_external_command(args);
+280:   if (cond_result == 0) {
+281:     for (int i = 0; i &lt; count; i++) {
+282:       parse_command(block[i], args);
+283:       execute_command(args);
+284:     }
+285:   }
+286: }
+289: void process_line(char *line, FILE *input) {
+290:   char *args[MAX_ARGS];
+291:   if (is_blank_line(line)) return;
+292:   if (strncmp(line, "if ", 3) == 0) {
+293:     handle_if_block(line, input);
+294:   } else {
+295:     parse_command(line, args);
+296:     execute_command(args);
+297:   }
+298: }</code></pre></p>
+    <p><b>③ env (새 코드)</b>
+<pre><code>01: int main(void) {
+02:   setenv("COLOR", "red", 1);
+03:   pid_t pid = fork();
+04:   if (pid == 0) {
+05:     sleep(1);
+06:     char *args[] = {"sh", "-c", "echo child: $COLOR", NULL};
+07:     execvp(args[0], args);
+08:     exit(1);
+09:   }
+10:   setenv("COLOR", "blue", 1);
+11:   wait(NULL);
+12:   printf("parent: %s\n", getenv("COLOR"));
+13:   return 0;
+14: }</code></pre></p>
+    <p><b>④ wc_mt (lab07 p.12–13, 원문)</b>
+<pre><code>95:  long block = size / num_threads;
+97:  for (int i = 0; i &lt; num_threads; i++) {
+98:    args[i].buffer = buffer;
+99:    args[i].start = i * block;
+100:   args[i].end = (i == num_threads - 1) ? size : (i + 1) * block;
+102:   // Prevent word splitting by adjusting start and end indices
+103:   if (i != 0) {
+104:     while (args[i].start &lt; size &amp;&amp; is_word_char(buffer[args[i].start])) {
+105:       args[i].start++;
+106:     }
+107:   }
+109:   if (i != num_threads - 1) {
+110:     while (args[i].end &lt; size &amp;&amp; is_word_char(buffer[args[i].end])) {
+111:       args[i].end++;
+112:     }
+113:   }
+115:   pthread_create(&amp;threads[i], NULL, count_words, &amp;args[i]);
+116: }
+118: int total = 0;
+119: for (int i = 0; i &lt; num_threads; i++) {
+120:   pthread_join(threads[i], NULL);
+121:   total += args[i].count;
+122: }
+/* count_words (29-38): for i in [start, end): a word char right after
+   a non-word char (or at start) counts as a new word.
+   is_word_char(c) = isalnum(c) */</code></pre></p>
+    <p><b>⑤ wc_mt_overlap (lab07 p.23–24, 원문)</b>
+<pre><code>/* producer, after the file is fully read */
+116:   pthread_mutex_lock(&amp;mutex);
+117:   is_done = 1;
+118:   pthread_cond_broadcast(&amp;not_empty);
+119:   pthread_mutex_unlock(&amp;mutex);
+120:   return NULL;
+
+/* consumer */
+125:   while (1) {
+126:     pthread_mutex_lock(&amp;mutex);
+127:     while (count == 0 &amp;&amp; !is_done) {
+128:       pthread_cond_wait(&amp;not_empty, &amp;mutex);
+129:     }
+132:     if (count == 0 &amp;&amp; is_done) {
+133:       pthread_mutex_unlock(&amp;mutex);
+134:       break;
+135:     }
+138:     Chunk chunk = buffer[out];
+139:     out = (out + 1) % BUFFER_CAPACITY;
+140:     count--;
+141:     pthread_cond_signal(&amp;not_full);
+142:     pthread_mutex_unlock(&amp;mutex);
+         ...  /* count words in the chunk, then add to total under the lock */
+154:   }</code></pre></p>
+    <p><b>⑥ join (새 코드, lec07 p.27–28 API)</b>
+<pre><code>01: void *sq(void *arg) {
+02:   long x = (long) arg;
+03:   return (void *) (x * x);
+04: }
+05: int main(void) {
+06:   pthread_t t[3];
+07:   void *r;
+08:   long sum = 0;
+09:   for (long i = 1; i &lt;= 3; i++)
+10:     pthread_create(&amp;t[i - 1], NULL, sq, (void *) i);
+11:   for (int i = 2; i &gt;= 0; i--) {
+12:     pthread_join(t[i], &amp;r);
+13:     sum += (long) r;
+14:   }
+15:   printf("%ld\n", sum);
+16:   return 0;
+17: }</code></pre></p>
+    <p><b>⑦ webserver-mt (lab08 p.25–27, 원문)</b>
+<pre><code>15: #define MAX_QUEUE 16
+16: #define THREAD_POOL_SIZE 4
+18: int queue[MAX_QUEUE];
+19: int front = 0, rear = 0, count = 0;
+76: void enqueue(int client_fd) {
+77:   pthread_mutex_lock(&amp;mutex);
+78:   while (count == MAX_QUEUE)
+79:     pthread_cond_wait(&amp;cond_nonfull, &amp;mutex);
+81:   queue[rear] = client_fd;
+82:   rear = (rear + 1) % MAX_QUEUE;
+83:   count++;
+85:   pthread_cond_signal(&amp;cond_nonempty);
+86:   pthread_mutex_unlock(&amp;mutex);
+87: }
+90: int dequeue() {
+91:   pthread_mutex_lock(&amp;mutex);
+92:   while (count == 0)
+93:     pthread_cond_wait(&amp;cond_nonempty, &amp;mutex);
+95:   int client_fd = queue[front];
+96:   front = (front + 1) % MAX_QUEUE;
+97:   count--;
+99:   pthread_cond_signal(&amp;cond_nonfull);
+100:  pthread_mutex_unlock(&amp;mutex);
+101:  return client_fd;
+102: }
+105: void* worker_thread(void* arg) {
+106:   while (1) {
+107:     int client_fd = dequeue();
+108:     handle_request(client_fd);   /* 27: read(client_fd, ...) first */
+109:   }
+110: }
+127: listen(server_fd, 10);
+131: for (int i = 0; i &lt; THREAD_POOL_SIZE; i++)
+132:   pthread_create(&amp;threads[i], NULL, worker_thread, NULL);
+135: while (1) {
+136:   client_fd = accept(server_fd, (struct sockaddr*)&amp;client_addr, &amp;client_len);
+137:   if (client_fd &lt; 0) { perror("accept"); continue; }
+142:   enqueue(client_fd);
+143: }</code></pre></p>
+    <p><b>⑧ pipe.c (lab08 p.9–12, lec08 p.15–18, 원문)</b>
+<pre><code>41:  int pipefd[2];
+42:  if (pipe(pipefd) == -1) { perror("pipe"); exit(1); }
+48:  pid_t pid1 = fork();
+49:  if (pid1 == 0) {
+51:      close(pipefd[0]);                // Close unused read end
+52:      dup2(pipefd[1], STDOUT_FILENO);  // Redirect stdout -&gt; pipe
+53:      close(pipefd[1]);                // Close after redirect
+55:      execvp(cmd1_argv[0], cmd1_argv);
+56:      perror("execvp cmd1 failed");
+57:      exit(1);
+58:  }
+61:  pid_t pid2 = fork();
+62:  if (pid2 == 0) {
+64:      close(pipefd[1]);                // Close unused write end
+65:      dup2(pipefd[0], STDIN_FILENO);   // Redirect stdin &lt;- pipe
+66:      close(pipefd[0]);                // Close after redirect
+68:      execvp(cmd2_argv[0], cmd2_argv);
+69:      perror("execvp cmd2 failed");
+70:      exit(1);
+71:  }
+74:  close(pipefd[0]);   // parent: close both ends
+75:  close(pipefd[1]);
+76:  waitpid(pid1, NULL, 0);
+77:  waitpid(pid2, NULL, 0);</code></pre></p>
+    <p><b>⑨ fork + pipe (새 코드)</b>
+<pre><code>01: int main(void) {
+02:   int p[2]; char c; int n = 0;
+03:   pipe(p);
+04:   fork();
+05:   fork();
+06:   write(p[1], "x", 1);
+07:   close(p[1]);
+08:   while (read(p[0], &amp;c, 1) &gt; 0)
+09:     n++;
+10:   printf("%d\n", n);
+11:   return 0;
+12: }</code></pre></p>
+    <p><b>⑩ timeserv.c (lec08 p.41–43, 원문)</b>
+<pre><code>23:  sock_id = socket(AF_INET, SOCK_STREAM, 0);
+28:  memset(&amp;saddr, 0, sizeof(saddr));
+29:  saddr.sin_family = AF_INET;
+30:  saddr.sin_port = htons(PORTNUM);          // PORTNUM 13000
+31:  saddr.sin_addr.s_addr = htonl(INADDR_ANY);
+33:  if (bind(sock_id, (struct sockaddr *)&amp;saddr, sizeof(saddr)) != 0)
+34:      oops("bind");                         // perror + exit(1)
+37:  if (listen(sock_id, 1) != 0)
+38:      oops("listen");
+41:  while (1) {
+42:      sock_fd = accept(sock_id, NULL, NULL);
+48:      printf("Connection accepted!\n");
+50:      thetime = time(NULL);
+51:      int len = snprintf(msg, sizeof(msg), "The time here is: %s", ctime(&amp;thetime));
+58:      if (write(sock_fd, msg, len) != len) { perror("write"); }
+62:      close(sock_fd);   // Close connection after sending response
+63:  }
+/* timeclnt.c: socket -&gt; connect -&gt;
+   47: messlen = read(sock_id, message, BUFSIZ);   (one read only)
+   51: write(STDOUT_FILENO, message, messlen);
+   54: close(sock_id); */</code></pre></p>
+    <p><b>⑪ fork server (새 코드, timeserv 변형)</b>
+<pre><code>01: while (1) {
+02:   int sock_fd = accept(sock_id, NULL, NULL);
+03:   if (fork() == 0) {          /* child */
+04:     close(sock_id);
+05:     write(sock_fd, "hello\n", 6);
+06:     close(sock_fd);
+07:     exit(0);
+08:   }
+09:   /* parent: goes back to accept() (no close here) */
+10: }
+/* client: socket -&gt; connect -&gt; */
+21: while ((n = read(sock, buf, sizeof(buf))) &gt; 0)
+22:   write(1, buf, n);
+23: printf("done\n");
+24: close(sock);</code></pre></p>
+  </div>
+  <div class="key nkey"><p class="label">2 · 핵심 정리 <button type="button" class="czbtn" data-cz="hide">가리고 떠올리기</button><button type="button" class="czbtn" data-cz="show">다 보기</button></p><ul><li>mini-shell-1은 open을 <span class="cz on" role="button" tabindex="0">fork 전 부모</span>에서 하고 부모는 그 fd를 <span class="cz on" role="button" tabindex="0">close하지 않는다</span> → 명령마다 fd 번호가 하나씩 늘어난다 [lab06 p.12]</li><li>wc_mt의 start 조정(103~107)과 end 조정(109~113)은 <span class="cz on" role="button" tabindex="0">둘 다</span> 있어야 정확하다. 하나만 지우면 단어를 <span class="cz on" role="button" tabindex="0">두 번 세거나 빠뜨린다</span> [lab07 p.12]</li><li>깨어난 thread가 실행될 때 상태가 그대로라는 <span class="cz on" role="button" tabindex="0">보장이 없다</span> → wait는 <span class="cz on" role="button" tabindex="0">while</span>로 다시 검사 [lec07 p.75, 77]</li><li>끝났다는 알림처럼 기다리는 thread <span class="cz on" role="button" tabindex="0">모두</span>가 알아야 하면 signal이 아니라 <span class="cz on" role="button" tabindex="0">broadcast</span> [lab07 p.23]</li><li>pipe와 socket의 EOF는 그 끝을 가진 <span class="cz on" role="button" tabindex="0">모든 fd</span>가 닫혀야 온다. fork로 복사된 fd도 <span class="cz on" role="button" tabindex="0">포함</span> [lec08 p.12, 21, socket 사본 규칙은 슬라이드 외 보충]</li><li>pthread_create, pthread_join은 성공 시 <span class="cz on" role="button" tabindex="0">0</span>, 실패 시 -1이 아니라 <span class="cz on" role="button" tabindex="0">errcode</span>를 반환 [lec07 p.27–28]</li></ul></div>
+  <div class="nstep"><p class="nlab"><span>3</span> 풀이 예</p>
+    <p class="sub">푸는 순서</p><ol><li>① 코드를 손으로 추적해 종이에 답 쓰기</li><li>② 펼쳐 맞추기</li><li>③ 틀린 문항은 why의 [근거] 슬라이드로 돌아가기</li></ol>
+  </div>
+  <div class="nstep"><p class="nlab"><span>4</span> 떠올리기</p>
+    <div class="check"><p class="label">떠올리기 카드 22장 · 답을 떠올린 뒤 펼치고 [맞음]/[틀림]</p><ol>
+      <li><p>(위 코드 기준: mini-shell-1 redirection) A freshly started mini-shell-1 (interactive mode) runs two commands in order:<br>1) <code>echo hi &gt; a.txt &gt; b.txt</code><br>2) <code>echo hello &gt;</code><br>Which of the following is correct?<br>A. a.txt contains "hi" and b.txt is empty; command 2 prints "hello".<br>B. a.txt is created but empty, b.txt contains "hi"; command 2 prints "hello &gt;".<br>C. Only b.txt is created; command 2 prints "hello".<br>D. Both files contain "hi"; command 2 prints a syntax error.</p><details><summary>답 보기</summary><div class="ans"><p><b>B</b></p><p>135~137줄은 &gt;를 만날 때마다 open(O_CREAT | O_TRUNC)한다. 첫 &gt;에서 a.txt가 만들어지고(길이 0), 두 번째 &gt;에서 output_fd가 b.txt의 fd로 덮어써진다. 158줄 dup2는 마지막 output_fd 하나만 쓰므로 hi는 b.txt로 간다. 명령 2는 &gt; 뒤에 인자가 없어 135줄 조건(args[i + 1])이 거짓이 되고, 144줄 else로 &gt;가 clean_args에 들어가 echo가 그대로 「hello &gt;」를 찍는다. 실행 확인: a.txt 0 byte, b.txt「hi」, 출력「hello &gt;」 [lab06 p.12]</p></div></details></li>
+      <li><p>(위 코드 기준: mini-shell-1 redirection) mini-shell-1 is started in interactive mode with only fds 0, 1, 2 open. The user types these three commands in order:<br>1) <code>ls &gt; a.txt</code><br>2) <code>ls &gt; b.txt</code><br>3) <code>cat &lt; a.txt</code><br>What is the value of input_fd in the shell process right after line 129 runs for command 3?<br>A. 0<br>B. 3<br>C. 4<br>D. 5</p><details><summary>답 보기</summary><div class="ans"><p><b>D</b></p><p>open은 fork 전에 부모(shell)에서 실행되고(129, 136줄), 부모 쪽 else 분기(164~167줄)는 waitpid만 하고 input_fd, output_fd를 close하지 않는다. 155, 159줄 close는 자식 안에서만 일어난다. 그래서 명령 1의 fd 3, 명령 2의 fd 4가 shell에 계속 열려 있고(fd leak), 명령 3의 open은 가장 작은 빈 번호 5를 받는다. 실행 확인: 디버그 출력 output_fd=3, output_fd=4, input_fd=5 (script file mode면 fopen한 파일이 3번이라 하나씩 밀린다) [lab06 p.12, lec06 p.47, 54]</p></div></details></li>
+      <li><p>(위 코드 기준: mini-shell-1 if) The following eight lines are typed at the terminal into mini-shell-1 (interactive mode, stdin is the keyboard), one per line:<br><code>if true</code> / <code>then</code> / <code>if false</code> / <code>then</code> / <code>echo X</code> / <code>fi</code> / <code>echo Y</code> / <code>fi</code><br>Ignoring the prompt and anything written to stderr, what appears on standard output?<br>A. Nothing<br>B. X only<br>C. Y only<br>D. X, then Y<br>E. Y, then X</p><details><summary>답 보기</summary><div class="ans"><p><b>D</b></p><p>handle_if_block은 then 뒤 줄을 모으다가 첫 토큰이 fi인 줄에서 멈춘다(257~259줄). 그래서 안쪽 fi에서 블록이 끝나고 block = {if false, then, echo X}가 된다. 조건 true가 성공(0)이므로 281~284줄이 블록을 한 줄씩 execute_command로 실행한다. 이때 if와 then은 그냥 외부 명령 이름으로 취급되어 execvp가 실패하고 stderr에 「if: command not found」, 「then: command not found」가 찍힌다. false 조건은 검사되지 않으므로 echo X가 실행되어 X. 그다음 main loop가 남은 줄을 읽어 echo Y → Y, 마지막 fi → 「fi: command not found」. 즉 중첩 if는 지원되지 않는다. 실행 확인: stdout X, Y, stderr 세 줄 [lab06 p.14–15]</p></div></details></li>
+      <li><p>True or False: In mini-shell-2, if the parent calls waitpid(pid, &amp;status, 0) (without WUNTRACED), waitpid() returns as soon as the foreground child is stopped by Ctrl+Z, and WIFSTOPPED(status) is then true.</p><details><summary>답 보기</summary><div class="ans"><p><b>False</b></p><p>옵션 0인 waitpid는 자식이 끝날 때까지 기다린다. 멈춘(stopped) 자식까지 감지하려면 waitpid(pid, &amp;status, <b>WUNTRACED</b>)로 바꿔야 하고, 그때 WIFSTOPPED(status)로 확인한다 [lab06 p.21]. 실행 확인: 자식을 멈추게 하자 옵션 0은 2초 timeout까지 돌아오지 않았고, WUNTRACED는 바로 돌아와 WIFSTOPPED = 1. (실험은 터미널이 없는 환경이라 Ctrl+Z가 보내는 SIGTSTP 대신 SIGSTOP으로 멈췄다. 멈춘 자식을 감지하는 규칙은 같다, 슬라이드 외 보충)</p></div></details></li>
+      <li><p>(위 코드 기준: env) What does this program print? (Assume every call succeeds.)<br>A. child: red / parent: blue<br>B. child: blue / parent: blue<br>C. child: red / parent: red<br>D. child: blue / parent: red</p><details><summary>답 보기</summary><div class="ans"><p><b>A</b></p><p>fork 순간 자식은 environment의 복사본(COLOR=red)을 받는다. 자식이 1초 자는 동안 부모가 10줄에서 blue로 바꿔도 자식의 사본은 그대로다. 7줄 execvp는 자식의 environ 문자열을 새 프로그램(sh)에 복사하므로 sh는 red를 본다. 부모는 자기 값 blue를 찍는다. 출력 순서는 wait(NULL) 때문에 child 줄이 먼저다. 실행 확인 [lec06 p.40, 53]</p></div></details></li>
+      <li><p>(위 코드 기준: wc_mt) Lines 102–107 (the start adjustment) are deleted; everything else is unchanged. The input file contains exactly <code>hello world foo\n</code> (16 bytes) and the program runs with 3 threads. What total does it print?<br>A. 2<br>B. 3<br>C. 4<br>D. 5</p><details><summary>답 보기</summary><div class="ans"><p><b>C</b></p><p>block = 16 / 3 = 5. thread 0은 [0, 5), end 자리 buffer[5]가 공백이라 그대로 → hello 1개. thread 1은 [5, 10)인데 buffer[10] = 'd'가 단어 문자라 110~112줄이 end를 11로 민다 → world 1개. thread 2는 start 조정이 지워져 10에서 시작 → [10, 16) = 「d foo\n」에서 d와 foo 2개. 'd'를 thread 1과 2가 둘 다 세어 4가 된다(정답 3). 실행 확인: 원본 3, 이 변형 4 [lab07 p.12]</p></div></details></li>
+      <li><p>(위 코드 기준: wc_mt) True or False: Deleting only lines 109–113 (the end adjustment) never changes the printed total, because the next thread's start adjustment already skips the part of a word that was cut at the boundary.</p><details><summary>답 보기</summary><div class="ans"><p><b>False</b></p><p>start 조정은 「경계 글자가 단어 문자면 앞 chunk 단어의 나머지」라고 보고 건너뛴다. 그런데 경계에서 새 단어가 막 시작하면 그 단어를 통째로 건너뛰고, end 조정이 없으니 앞 thread도 그 단어를 세지 않는다. 반례: 파일 「a bc」(4 byte), 2 threads → block 2, thread 0은 [0, 2) 「a 」 1개, thread 1은 start 2('b')에서 4까지 밀려 0개 → 1(정답 2). 원본은 thread 0의 end도 4까지 늘려 bc를 센다. 실행 확인: 무작위 입력 400개에서 원본 오차 0회, 109~113 삭제 169회, 102~107 삭제 219회. hello world foo 같은 입력에서는 우연히 맞으므로 never가 틀린 말이다 [lab07 p.12]</p></div></details></li>
+      <li><p>Three threads run concurrently without synchronization. counter is initially 0, each line executes atomically, and each function runs exactly once.<br>Thread A: A1: int t = counter; A2: t = t + 1; A3: counter = t;<br>Thread B: B1: int t = counter; B2: t = t + 3; B3: counter = t;<br>Thread C: C1: int t = counter; C2: t = t + 3; C3: counter = t;<br>List ALL possible final values of counter.</p><details><summary>답 보기</summary><div class="ans"><p><b>1, 3, 4, 6, 7</b></p><p>최종값 = 마지막으로 쓴 thread가 읽은 값 + 자기 증가분이다. 각 thread가 읽을 수 있는 값은 0이거나 다른 thread가 이미 써 둔 값이다. A 마지막: 0, 3, 6을 읽으면 1, 4, 7. B나 C 마지막: 0, 1, 3, 4를 읽으면 3, 4, 6, 7. 2는 1을 읽고 +1 해야 하는데 1은 A만 쓰고 A는 한 번뿐이라 불가, 5는 4를 읽고 +1(4는 A가 이미 쓴 뒤에만 생김) 또는 2를 읽고 +3(2는 생기지 않음)이라 불가. 전수 나열 스크립트 결과 {1, 3, 4, 6, 7} [lec07 p.35–37, 연습 Q4 확장]</p></div></details></li>
+      <li><p>(위 코드 기준: wc_mt_overlap) Line 118 is changed from pthread_cond_broadcast(&amp;not_empty) to pthread_cond_signal(&amp;not_empty). The program runs with 3 consumer threads, and main joins the producer and all consumers. Which of the following CAN happen?<br>A. The total word count becomes larger than the correct value.<br>B. The producer blocks forever at line 104 even though consumers are running.<br>C. Two consumers take the same chunk from the buffer.<br>D. A consumer sleeps forever at line 128, so main never returns from pthread_join() for that consumer.</p><details><summary>답 보기</summary><div class="ans"><p><b>D</b></p><p>is_done = 1 알림을 signal로 바꾸면 그때 128줄에서 자고 있는 consumer 중 하나만 깨어난다. 깨어난 consumer는 132줄 조건으로 break할 뿐 not_empty를 다시 signal하지 않으므로(141줄은 not_full), 남은 consumer를 깨울 thread가 없다. 실행 확인: producer를 1초 늦춰 consumer 셋을 먼저 재우자 둘만 끝나고 프로그램이 timeout까지 멈췄다(broadcast 원본은 정상 종료). consumer가 아직 잠들기 전이면 정상 종료될 수도 있어서 「CAN happen」이다. A와 C는 138~140줄을 lock 안에서 하므로 불가, B는 consumer가 chunk를 꺼낼 때마다 not_full을 signal하므로 불가 [lab07 p.23–24, lec07 p.77]</p></div></details></li>
+      <li><p>(위 코드 기준: join) What does this program print?<br>A. 6<br>B. 9<br>C. 14<br>D. The output may differ from run to run because the threads are joined in reverse order.</p><details><summary>답 보기</summary><div class="ans"><p><b>C</b></p><p>각 thread는 인자 i를 받아 i * i를 반환하고, pthread_join(t[i], &amp;r)은 그 thread가 끝날 때까지 기다린 뒤 반환값을 r에 받아 온다(retval [lec07 p.28]). 이미 끝난 thread를 join하면 기다리지 않고 바로 돌아온다 [lec07 p.32]. join 순서와 실행 순서가 달라도 합은 1 + 4 + 9 = 14로 같다. 실행 확인: 5회 모두 14</p></div></details></li>
+      <li><p>True or False: Like fork() and most system calls, pthread_create() returns −1 on failure, so the error must be read from errno.</p><details><summary>답 보기</summary><div class="ans"><p><b>False</b></p><p>pthread_create의 RETURNS는 성공 0, 실패 시 errcode(오류 번호 자체)다. pthread_join, pthread_mutex_lock, pthread_mutex_unlock도 같은 방식(0 또는 errcode)이다. -1과 errno를 쓰는 것은 fork, read 같은 system call 쪽이다 [lec07 p.27–28, 50–51]</p></div></details></li>
+      <li><p>True or False: In t0.c (main prints "main: begin", creates T1 that prints "A" and T2 that prints "B", joins T1 and then T2, and prints "main: end"), "main: begin" is always the first line and "main: end" is always the last line, while the relative order of "A" and "B" can vary from run to run.</p><details><summary>답 보기</summary><div class="ans"><p><b>True</b></p><p>main: begin은 thread를 만들기 전에, main: end는 두 pthread_join이 끝난 뒤에 찍히므로 위치가 고정이다. A와 B의 순서만 scheduler가 정한다(Thread Trace 1~3, Execution order varies) [lec07 p.29–33]. 실행 확인: 2000회 중 A B 1998회, B A 2회, 첫 줄과 끝 줄은 항상 같음. 「모든 줄이 예측 불가」로 고르면 틀린다</p></div></details></li>
+      <li><p>True or False: If pthread_cond_signal() is called while no thread is waiting on the condition variable, the condition variable keeps the signal, so the next thread that calls pthread_cond_wait() returns at once without sleeping.</p><details><summary>답 보기</summary><div class="ans"><p><b>False</b></p><p>기다리는 thread가 없을 때 signal은 아무 효과 없이 그냥 return한다. 나중에 wait를 부른 thread는 잠들고 깨워 줄 signal이 다시 오지 않으면 영원히 멈춘다(gets stuck). 그래서 state variable done을 lock 안에서 검사해야 한다 [lec07 p.64–65]</p></div></details></li>
+      <li><p>(위 코드 기준: webserver-mt) Clients connect one by one but never send any data, so a worker that dequeues a client blocks in read() inside handle_request(). After the 21st client has connected and every thread has run as far as it can, which statement is correct?<br>A. main is blocked in pthread_cond_wait() at line 79; accept() has returned 21 times.<br>B. main is blocked in accept() at line 136; accept() has returned 20 times.<br>C. main is blocked in pthread_cond_wait() at line 93.<br>D. enqueue() returns −1 and the 21st connection is closed.</p><details><summary>답 보기</summary><div class="ans"><p><b>A</b></p><p>worker 4개(THREAD_POOL_SIZE)가 client 1~4를 하나씩 꺼내 read에서 멈추고, client 5~20이 queue 16칸(MAX_QUEUE)을 채운다. 21번째 accept는 성공하지만 enqueue의 78줄에서 count == MAX_QUEUE라 79줄 cond_nonfull에서 잠든다. 93줄은 worker가 쓰는 dequeue 쪽이고, enqueue에는 실패 반환이 없다. 그 뒤 client는 listen queue(크기 10)에서 accept를 기다린다 [lab08 p.25–27, lec08 p.38]. 실행 확인: client 20개면 accept 20회, wait 0회 / 21개면 accept 21회, 79줄 wait 1회</p></div></details></li>
+      <li><p>(위 코드 기준: webserver-mt) Line 92 is changed from <code>while (count == 0)</code> to <code>if (count == 0)</code>. A thread woken by a signal must re-acquire the mutex before it continues. Which of the following CAN happen?<br>A. Nothing changes, because only one thread (main) ever calls enqueue().<br>B. A worker returns from pthread_cond_wait() when count is already 0, takes a queue slot that holds no new client, makes count −1, and one accepted client may never be served.<br>C. Two workers hold the mutex at the same time.<br>D. A worker returns from pthread_cond_wait() without holding the mutex.</p><details><summary>답 보기</summary><div class="ans"><p><b>B</b></p><p>순서: worker W1이 count 0이라 93줄에서 잔다 → main이 client A를 넣고 count 1, signal로 W1을 깨움 → W1이 mutex를 다시 얻기 전에 방금 요청을 끝낸 W2가 dequeue에 들어와 count 1을 보고 A를 가져감(count 0) → W1이 mutex를 얻고 if라 다시 검사하지 않고 95~97줄 실행: 빈 칸을 읽고 count −1. 다음 client B가 들어오면 count가 0으로 돌아가 worker들은 다시 잠들고 B는 queue에 남는다. 경쟁은 consumer(worker)끼리라 producer가 하나여도 생긴다(A 오답). C는 mutex가 막고, D는 pthread_cond_wait가 mutex를 다시 얻은 뒤에만 돌아오므로 불가 [lec07 p.62]. 전수 나열 스크립트: while은 두 worker가 101, 102를 하나씩 받는 결과만, if는 한 worker가 빈 칸 값 0을 받는 결과가 추가로 나옴 [lec07 p.74–77, lab08 p.26]</p></div></details></li>
+      <li><p>(위 코드 기준: pipe.c) The program runs as <code>./pipe "cat test.txt" sort</code>. Exactly ONE of the following lines is deleted. Which deletion makes the program never terminate?<br>A. line 51<br>B. line 53<br>C. line 64<br>D. line 66</p><details><summary>답 보기</summary><div class="ans"><p><b>C</b></p><p>64줄을 지우면 sort를 실행할 자식 2가 write end(pipefd[1])를 그대로 가진 채 exec한다. pipe의 read는 write end가 모두 닫혀야 EOF(0)를 받는데, sort 자신이 write end를 들고 있으니 EOF가 오지 않는다. sort는 입력을 다 읽은 뒤에 출력하므로 아무것도 찍지 않고 read에서 멈추고, 부모는 77줄 waitpid(pid2)에서 멈춘다. 51, 66줄은 안 쓰는 read end가 남을 뿐이고, 53줄은 cat이 끝나면 그 fd도 닫히므로(process 종료 시 fd 정리, 슬라이드 외 보충) 정상 종료. 실행 확인: 64줄 삭제만 timeout, 나머지는 a b c 정렬 출력 [lec08 p.21, lab08 p.9–12]</p></div></details></li>
+      <li><p>(위 코드 기준: fork + pipe) Assume every call succeeds. Which statement is guaranteed?<br>A. Four lines are printed and every line is 1.<br>B. The program may hang, because some process blocks in read() forever.<br>C. Exactly two lines are printed.<br>D. The original parent always prints 4.<br>E. Exactly four lines are printed, and the printed numbers always add up to 4.</p><details><summary>답 보기</summary><div class="ans"><p><b>E</b></p><p>fork를 두 번 연달아 하므로 process는 4개이고, 넷 모두 6~10줄을 실행한다. 각자 1 byte를 쓰고 자기 write end를 닫는다. 4개의 write end가 모두 닫히고 pipe가 비면 read가 0(EOF)을 돌려주므로 아무도 영원히 멈추지 않는다(B 오답). pipe는 FIFO라 읽은 byte는 사라지고 여러 reader는 서로 다른 부분을 가져가므로, 누가 몇 개를 읽는지는 매번 다르지만 합은 4다 [lec08 p.21]. 실행 확인 300회: (0, 0, 1, 3), (0, 1, 1, 2), (0, 0, 2, 2) 분배가 나왔고 항상 4줄, 합 4</p></div></details></li>
+      <li><p>(위 코드 기준: timeserv.c) Line 62 (close(sock_fd)) is deleted. The server starts with only fds 0, 1, 2 open, and three timeclnt clients run one after another. Which is correct?<br>A. Each timeclnt hangs forever, because it never receives EOF.<br>B. Every timeclnt prints the time and exits normally; the server's sock_fd is 4, 5, 6 for the three clients.<br>C. Every timeclnt prints the time; sock_fd is 4 every time.<br>D. The second client's connect() fails because the server is still connected to the first client.</p><details><summary>답 보기</summary><div class="ans"><p><b>B</b></p><p>timeclnt는 read를 <b>한 번만</b> 하고(47줄) 받은 줄을 출력한 뒤 스스로 close한다. EOF를 기다리지 않으므로 서버가 닫지 않아도 정상 종료한다. 서버 쪽은 연결 fd를 닫지 않으니 4, 5가 계속 열려 있고 accept는 가장 작은 빈 번호 4, 5, 6을 차례로 받는다(원본은 매번 4). EOF까지 읽는 client였다면 A처럼 멈춘다. listening socket(sock_id 3)은 그대로라 D도 오답. 실행 확인: client 3개 정상 종료, sock_fd 4, 5, 6 / EOF까지 읽는 client는 timeout [lec08 p.39–40, 43, 48]</p></div></details></li>
+      <li><p>(위 코드 기준: fork server) The server forks a child for each client; the child sends "hello\n" and closes its copy of sock_fd, but the parent never closes sock_fd. What does the client do?<br>A. Prints hello, then done, and exits.<br>B. Prints nothing and blocks in connect().<br>C. Prints hello, then blocks forever in read() without printing done.<br>D. Prints done only, because the child closed the connection before writing.</p><details><summary>답 보기</summary><div class="ans"><p><b>C</b></p><p>fork하면 자식이 부모의 fd table을 물려받아 연결 fd가 부모와 자식 양쪽에 하나씩 있다 [lec08 p.12]. 연결은 그 fd가 <b>모두</b> 닫혀야 끝나고, 그래야 client의 read가 EOF를 받는다(pipe의 write end를 모두 닫아야 EOF인 것과 같은 원리 [lec08 p.21, 40], socket fd 공유 부분은 슬라이드 외 보충). 자식이 close해도 부모 사본이 열려 있어 client는 hello를 받은 뒤 21줄 read에서 멈춘다. 실행 확인: client는 hello 출력 후 timeout, 부모의 accept 번호는 4, 5로 늘어남 / 부모에 close(sock_fd)를 넣으면 done 출력 후 종료, 번호는 매번 4</p></div></details></li>
+      <li><p>True or False: Because timeserv.c calls listen(sock_id, 1), the server can serve at most one client during its whole lifetime.</p><details><summary>답 보기</summary><div class="ans"><p><b>False</b></p><p>listen의 두 번째 인자는 아직 accept되지 않은 연결이 기다리는 queue 크기다(queue size = 1 → 1 connection can wait). 서버는 while(1)로 accept를 반복하므로 client를 몇 명이든 차례로 처리한다 [lec08 p.38, 43]. 실행 확인: timeclnt 3개를 차례로 실행해 모두 시각을 받음</p></div></details></li>
+      <li><p>(위 코드 기준: timeserv.c) While one timeserv is still running, a second copy of timeserv is started on the same machine. What happens to the second copy?<br>A. It also binds port 13000, and the two servers share incoming clients.<br>B. bind() succeeds, but accept() returns −1 for every client.<br>C. It blocks in bind() until the first server exits.<br>D. bind() fails, so it prints "bind: Address already in use" and exits with status 1.</p><details><summary>답 보기</summary><div class="ans"><p><b>D</b></p><p>port 13000에는 이미 첫 서버의 socket이 bind되어 있어 두 번째 bind가 실패한다(Address already in use, 이 오류 이름은 슬라이드 외 보충). 33~34줄에서 bind 반환값이 0이 아니면 oops가 perror 후 exit(1)한다. bind는 기다리지 않고 바로 실패를 돌려준다. 참고로 lab08 webserver-mt 120줄의 setsockopt(SO_REUSEADDR)는 서버를 끈 직후 같은 port로 다시 띄울 수 있게 하는 옵션이고, 실행 중인 서버와 동시에 bind하게 해 주지는 않는다(슬라이드 외 보충). 실행 확인: 「bind: Address already in use」, 종료 코드 1 [lec08 p.37, 42]</p></div></details></li>
+      <li><p>(위 코드 기준: timeserv.c) On an x86 (little-endian) PC, line 30 is written as <code>saddr.sin_port = PORTNUM;</code> without htons(). timeclnt is unchanged (it still uses htons(atoi(av[2]))). What happens with <code>./timeclnt 127.0.0.1 13000</code>?<br>A. It works exactly as before.<br>B. bind() fails in the server.<br>C. connect() fails (connection refused), because the server is actually listening on a different port number.<br>D. The client connects, but the time string arrives with its bytes reversed.</p><details><summary>답 보기</summary><div class="ans"><p><b>C</b></p><p>sin_port에는 network byte order 값이 들어가야 하고 htons가 그 변환을 한다 [lec08 p.42, 47]. x86은 little-endian이라 13000(0x32C8)을 그대로 넣으면 두 byte가 뒤집혀 network에서는 0xC832 = 51250번 port로 해석된다(endian 설명은 슬라이드 외 보충). bind는 51250으로 성공하고, client는 올바르게 변환한 13000으로 접속하므로 그 port에는 아무도 없다. data 내용은 byte 순서와 무관하다(D 오답). 실행 확인: 13000 접속은 Connection refused, 51250 접속은 시각 수신</p></div></details></li>
+    </ol></div>
+  </div>
+</section>
+<section class="lesson nchunk" id="rcF" data-ch="9" data-title="최종 회상" data-src="g-s0,s0-1,s0-2,s0-3,s0-4,g-s6,s6-1,s6-2,s6-3,s6-4,s6-5,s6-6,s6-7,s6-8,s6-9,g-s8a,s8a-1,s8a-2,s8a-3,s8a-4,g-s7,s7-1,s7-2,s7-3,s7-4,s7-5,s7-6,s7-7,s7-8,s7-9,g-s8b,s8b-1,s8b-2,s8b-3,s8b-4,s8b-5,g-ex,g-sm,sm-1,sm-2,sx-1" data-max="40" data-final="1">
   <p class="eyebrow">되짚기 <span class="pages">약 15분</span></p>
   <h2>최종 회상</h2>
   <p class="goal">시험 직전 마지막 떠올리기입니다. 밤사이 <b>몰랐다</b>를 누른 줄이 먼저 나오고, 나머지는 무작위로 채웁니다. 다 맞힐 때까지 반복됩니다.</p>
@@ -2460,7 +2784,7 @@ Hardware: restore regs(B) from k-stack(B)
 
 <script>
 (function(){
-  var CH = {"0":"시작","s0":"기초 0 (중간 복습)","s6":"Shell (Q1, Q2)","s8a":"Pipe (Q6, Q7)","s7":"Threads (Q3, Q4, Q5)","s8b":"Socket (Q8)","sm":"모의 시험","mx":"섞어 풀기 · 연습기","9":"최종 회상","m":"모아 보기"};
+  var CH = {"0":"시작","s0":"기초 0 (중간 복습)","s6":"Shell (Q1, Q2)","s8a":"Pipe (Q6, Q7)","s7":"Threads (Q3, Q4, Q5)","s8b":"Socket (Q8)","sm":"모의 시험","sx":"어려운 변형","mx":"섞어 풀기 · 연습기","9":"최종 회상","m":"모아 보기"};
   var store = {
     get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},
     set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
@@ -2529,7 +2853,7 @@ Hardware: restore regs(B) from k-stack(B)
     document.getElementById("bar").style.width=(countable.length?n/countable.length*100:0)+"%";
     var g=document.getElementById("chapGrid");
     if(g){
-      g.innerHTML=["s0","s6","s8a","s7","s8b","sm","9","mx"].map(function(c){
+      g.innerHTML=["s0","s6","s8a","s7","s8b","sm","sx","9","mx"].map(function(c){
         var ls=L.filter(function(s){return s.dataset.ch===c});
         var d=ls.filter(function(s){return done[s.id]}).length;
         var first=ls[0]?ls[0].id:"";
@@ -3925,7 +4249,7 @@ function $(e,t,u,x=h=>h){return e*x(.5-t*(.5-u))}function se(e){return[-e[0],-e[
     // 순서: 읽기 → 풀이 예 → 빈칸 풀이 → 핵심 떠올리기 → 확인(읽은 뒤 조금 시간을 두고 떠올리기)
     var G = { "읽기": 0, "그림": 0, "풀이 예": 1, "빈칸 풀이": 2, "그림 빈칸": 2, "핵심 떠올리기": 3, "외우는 고리": 3, "떠올리기 카드": 4 };
     // 모의 시험은 핵심 정리가 답을 알려 주므로 문제(카드)를 다 푼 뒤에 보여 준다
-    if (/^sm-/.test(sec.id)) { G["핵심 떠올리기"] = 5; G["외우는 고리"] = 5; }
+    if (/^s[mx]-/.test(sec.id)) { G["핵심 떠올리기"] = 5; G["외우는 고리"] = 5; }
     if (sec.id !== "n9") { steps.forEach(function (s, n) { s.o = n; }); steps.sort(function (a, b) { return ((G[a.k] || 0) - (G[b.k] || 0)) || (a.o - b.o); }); }
     // ◐ 핵심만 단원은 읽기 카드를 건너뛴다(그림은 남김)
     if (sec.dataset.pri === "B") steps = steps.filter(function (s) { return s.k !== "읽기"; });
@@ -4080,5 +4404,5 @@ function $(e,t,u,x=h=>h){return e*x(.5-t*(.5-u))}function se(e){return[-e[0],-e[
 })();
 
 </script>
-<script>if("serviceWorker" in navigator){var hadC=!!navigator.serviceWorker.controller,swReg=null;navigator.serviceWorker.register("sw.js",{scope:"./"}).then(function(r){swReg=r}).catch(function(){});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&swReg)swReg.update().catch(function(){})});navigator.serviceWorker.addEventListener("controllerchange",function(){try{var k="swr:202612131247";if(hadC&&!sessionStorage.getItem(k)){sessionStorage.setItem(k,"1");location.reload()}}catch(e){}})}</script>
+<script>if("serviceWorker" in navigator){var hadC=!!navigator.serviceWorker.controller,swReg=null;navigator.serviceWorker.register("sw.js",{scope:"./"}).then(function(r){swReg=r}).catch(function(){});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&swReg)swReg.update().catch(function(){})});navigator.serviceWorker.addEventListener("controllerchange",function(){try{var k="swr:202612131314";if(hadC&&!sessionStorage.getItem(k)){sessionStorage.setItem(k,"1");location.reload()}}catch(e){}})}</script>
 </body></html>
