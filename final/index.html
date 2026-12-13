@@ -427,23 +427,41 @@ body.oc-mode:has(section.lesson.on .oc) #doneRow,body.oc-mode:has(section.lesson
   </ul><p>목차가 <b>시간표 순서</b>라서 <b>[다음]만 누르면</b> 돼요. 한 장씩 카드로 넘기세요. 한 장에서 3분 넘게 막히면 [틀림]을 누르고 넘어가요. 원리는 틀렸을 때만 다시 봐요.</p></div>
 
   <div class="tbl"><table id="plan">
-    <thead><tr><th>날짜</th><th>1교시 45분 + 2교시 45분 = 최소선</th><th>3교시 40분 (여유 있으면)</th></tr></thead>
+    <thead><tr><th>시간</th><th>할 일 (50분 공부 + 10분 쉬기)</th><th>밀리면</th></tr></thead>
     <tbody>
-      <tr data-t="2026-12-10T23:59"><td class="t">12/10 (목)</td><td><b>기초 0</b> 4단원 (fd, fork, execvp, wait) → <b>Shell</b> ★ stdio, ★ redirection (Q2)</td><td>◐ local variable, ★ environment (Q1), ○ 카드 4단원, 연습기 「fd 표」 1문제, 되짚기</td></tr>
-      <tr data-t="2026-12-11T23:59"><td class="t">12/11 (금)</td><td>시작 5분: 어제 [틀림] 카드 + <a href="#g-ex">시험 영어 표</a> → <b>Pipe</b> ★ 4단원 (Q6, Q7)</td><td><b>Threads</b> ★ thread 개념 (Q3), ◐ API, 되짚기</td></tr>
-      <tr data-t="2026-12-12T23:59"><td class="t">12/12 (토)</td><td>시작 5분 → ★ race condition (Q4) + 연습기 2문제 → ◐ lock, ★ condition variable</td><td>Q1, Q2, Q6, Q7 원문 다시 풀기 (아래 「모의 시험」에서 고르기), 되짚기</td></tr>
-      <tr data-t="2026-12-13T23:59"><td class="t">12/13 (일)</td><td>시작 5분 (+ <a href="#g-ex">시험 영어 표</a> 2분) → ◐ producer/consumer, ★ Q5 trace → <b>Socket</b> ◐ 개념, ★ server 단계</td><td>○ client, ★ Q8 원격 명령 서버 (밀리면 12/14 1교시로), 되짚기</td></tr>
-      <tr data-t="2026-12-14T23:59"><td class="t">12/14 (월)</td><td>시작 5분 → <a href="#g-ex">시험 영어 표</a> 2분 → <b>모의 시험</b>: <b>시험지 방식</b>(오른쪽 위 「전체 보기」로 열고 답을 펼치지 않은 채 종이에 다 쓴 뒤 한꺼번에 채점, 처음 보는 변형을 읽는 데 걸린 시간 기록)</td><td>모의에서 틀린 유형만 연습기와 새 문제로, ○ web server, 「최종 회상」</td></tr>
-      <tr data-t="2026-12-15T10:30"><td class="t">12/15 (화) 아침</td><td>60분, <b>새 내용 금지</b>: 되짚기 주문 줄 → 오답 노트 → Q5와 Q8 부록 코드 한 번 훑기</td><td>10:30 출발 → 11:00 IT5-224/225</td></tr>
+      <tr><td class="t" colspan="3"><b>12/13 (일) 오후 3시 시작</b>: 기초, Shell, Pipe, Threads 첫 단원</td></tr>
+      <tr data-t="2026-12-13T15:50"><td class="t">15:00</td><td><b>기초 0</b> 4단원 (fd, fork, execvp, wait). 진도에 이미 끝난 표시가 있으면 카드만 10분 보고 바로 Shell로</td><td>읽기 빼고 카드만</td></tr>
+      <tr data-t="2026-12-13T16:50"><td class="t">16:00</td><td><b>Shell</b> ★ stdio, ★ redirection (Q2)</td><td>지키기</td></tr>
+      <tr data-t="2026-12-13T17:50"><td class="t">17:00</td><td>★ environment (Q1), ◐ local variable, 끝에 <a href="#g-ex">시험 영어 표</a> 5분</td><td>◐ 카드만</td></tr>
+      <tr data-t="2026-12-13T19:00"><td class="t">18:00</td><td>저녁, 쉬기</td><td></td></tr>
+      <tr data-t="2026-12-13T19:50"><td class="t">19:00</td><td><b>Pipe</b> ★ pipe() 만들기, ★ fork와 dup2</td><td>지키기</td></tr>
+      <tr data-t="2026-12-13T20:50"><td class="t">20:00</td><td>★ block, EOF, SIGPIPE (Q6), ★ 안 쓰는 끝 (Q7)</td><td>지키기</td></tr>
+      <tr data-t="2026-12-13T21:50"><td class="t">21:00</td><td><b>Threads</b> ★ thread 개념 (Q3), ◐ API</td><td>◐ API는 내일 아침으로</td></tr>
+      <tr data-t="2026-12-13T23:59"><td class="t">22:00</td><td>되짚기 20분: 오늘 [틀림] 카드만. 남으면 Shell ○ 카드. <b>23:30 전에 자기</b> (잠이 오늘 외운 것을 굳혀요)</td><td>○ 버리기</td></tr>
+      <tr><td class="t" colspan="3"><b>12/14 (월)</b>: Threads 나머지, Socket, 모의 시험</td></tr>
+      <tr data-t="2026-12-14T09:45"><td class="t">09:30</td><td>시작 15분: 어제 [틀림] 카드 + <a href="#g-ex">시험 영어 표</a></td><td>지키기</td></tr>
+      <tr data-t="2026-12-14T10:40"><td class="t">09:45</td><td>★ race condition (Q4) + 연습기 2문제 (종이에 줄 번호 따라 쓰기)</td><td>지키기</td></tr>
+      <tr data-t="2026-12-14T11:40"><td class="t">10:50</td><td>◐ lock, ★ condition variable</td><td>◐ 카드만</td></tr>
+      <tr data-t="2026-12-14T12:40"><td class="t">11:50</td><td>◐ producer/consumer, ★ Q5 trace (Appendix #1)</td><td>Q5는 지키기</td></tr>
+      <tr data-t="2026-12-14T13:40"><td class="t">12:40</td><td>점심, 쉬기</td><td></td></tr>
+      <tr data-t="2026-12-14T14:30"><td class="t">13:40</td><td><b>Socket</b> ◐ 개념, ★ server 6단계</td><td>◐ 카드만</td></tr>
+      <tr data-t="2026-12-14T15:30"><td class="t">14:40</td><td>★ Q8 원격 명령 서버, ○ client</td><td>○ 버리기</td></tr>
+      <tr data-t="2026-12-14T16:00"><td class="t">15:40</td><td>쉬기 15분 → <a href="#g-ex">시험 영어 표</a> 2분</td><td></td></tr>
+      <tr data-t="2026-12-14T17:00"><td class="t">16:00</td><td><b>모의 시험 45분, 시험지 방식</b>: 오른쪽 위 「전체 보기」로 열고 답을 펼치지 않은 채 종이에 다 쓴다. 처음 보는 변형을 읽는 데 걸린 시간 기록</td><td>절대 지키기</td></tr>
+      <tr data-t="2026-12-14T17:50"><td class="t">17:00</td><td>한꺼번에 채점 → 틀린 문항마다 해당 단원 카드로 돌아가기</td><td>지키기</td></tr>
+      <tr data-t="2026-12-14T19:00"><td class="t">17:50</td><td>저녁, 쉬기</td><td></td></tr>
+      <tr data-t="2026-12-14T20:30"><td class="t">19:00</td><td>틀린 유형만 연습기와 새 문제로. 남으면 ○ 단원 (process, lab-07, web server, Shell ○)</td><td>○ 버리기</td></tr>
+      <tr data-t="2026-12-14T23:59"><td class="t">20:30</td><td>「최종 회상」 + 원문 8문항을 답 가리고 한 번 더. <b>23:00 전에 자기</b></td><td>지키기</td></tr>
+      <tr data-t="2026-12-15T10:30"><td class="t">12/15 (화) 08:30</td><td>60분, <b>새 내용 금지</b>: 되짚기 주문 줄 → 오답 노트 → Q5와 Q8 부록 코드 한 번 훑기</td><td>10:30 출발 → 11:00 IT5-224/225</td></tr>
     </tbody>
   </table></div>
 
   <div class="key"><p class="label">밀렸을 때 버리는 순서 (위부터)</p><ol>
-    <li>3교시 전체</li>
+    <li>되짚기와 19:00 칸의 ○ 단원</li>
     <li>○ 단원</li>
     <li>◐ 단원의 빈칸 풀이 (카드만 남기기)</li>
     <li>★ 단원의 읽기 (핵심, 풀이 예, 카드만 남기기)</li>
-  </ol><p class="home-note"><b>끝까지 지키는 것</b>: 연습 문제 원문 8문항과 변형, 시작 5분, 하루 끝 되짚기, 12/14 모의 시험. 하루가 통째로 밀리면 다음 날 ★ 2개를 1교시와 2교시에 하나씩 넣고 나머지는 ◐로 낮춰요.</p></div>
+  </ol><p class="home-note"><b>끝까지 지키는 것</b>: 연습 문제 원문 8문항과 변형, 아침 시작 15분, 12/14 16:00 모의 시험, 잠. 한 칸이 밀리면 다음 칸을 미루지 말고 그 칸의 「밀리면」대로 줄여서 시간표 시각에 맞춰요. 16:00 모의 시험 시각은 옮기지 않아요.</p></div>
 
   <div class="key"><p class="label">연습 문제 8문항이 있는 곳</p><ul>
     <li>Q1 shell variables T/F → Shell 「environment」</li>
@@ -461,7 +479,7 @@ body.oc-mode:has(section.lesson.on .oc) #doneRow,body.oc-mode:has(section.lesson
 
   <div class="key"><p class="label">규칙</p><ul>
     <li>[집중 15분]을 누르고 시작. 소리가 나면 5분 쉬기. 쉬는 동안 영상은 안 봐요.</li>
-    <li>2교시까지 끝나면 <b>오늘 최소선 끝</b>이에요. 3교시는 보너스예요.</li>
+    <li>지금 할 칸은 표에서 색으로 표시돼요. 시각이 지나면 다음 칸으로 넘어가요.</li>
     <li>race condition, Q5 같은 순서 문제는 읽기만 하지 말고 <b>종이에 줄 번호를 따라 써요</b>. 틀리면 그 자리에서 연습기로 새 문제를 하나 더 풀어요.</li>
     <li>시험은 영어예요. 카드의 영어 문장은 소리 내어 한 번 읽어요. 전공 용어는 사이트에서도 영어 그대로라 시험지와 같아요. 헷갈리는 쪽은 <b>always, only, immediately, redundantly 같은 일반 영어</b>라서 <a href="#g-ex">시험 영어 표</a>에 모아 뒀어요.</li>
     <li>답은 한국어로 써도 돼요. 이유를 쓸 때는 <b>한국어 문장 + 핵심 용어는 영어</b>로 써요(예: F, write end가 모두 닫혀야 EOF).</li>
@@ -4062,5 +4080,5 @@ function $(e,t,u,x=h=>h){return e*x(.5-t*(.5-u))}function se(e){return[-e[0],-e[
 })();
 
 </script>
-<script>if("serviceWorker" in navigator){var hadC=!!navigator.serviceWorker.controller,swReg=null;navigator.serviceWorker.register("sw.js",{scope:"./"}).then(function(r){swReg=r}).catch(function(){});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&swReg)swReg.update().catch(function(){})});navigator.serviceWorker.addEventListener("controllerchange",function(){try{var k="swr:202612101901";if(hadC&&!sessionStorage.getItem(k)){sessionStorage.setItem(k,"1");location.reload()}}catch(e){}})}</script>
+<script>if("serviceWorker" in navigator){var hadC=!!navigator.serviceWorker.controller,swReg=null;navigator.serviceWorker.register("sw.js",{scope:"./"}).then(function(r){swReg=r}).catch(function(){});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&swReg)swReg.update().catch(function(){})});navigator.serviceWorker.addEventListener("controllerchange",function(){try{var k="swr:202612131247";if(hadC&&!sessionStorage.getItem(k)){sessionStorage.setItem(k,"1");location.reload()}}catch(e){}})}</script>
 </body></html>
